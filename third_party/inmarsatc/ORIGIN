@@ -1,0 +1,5 @@
+Upstream: https://github.com/cropinghigh/inmarsatc
+Commit: cda1242e79981d71cd8608e971c8dbc691942b10
+
+The GPLv3 license, README and C++ sources and headers are copied verbatim
+from this commit. Debian builds link the library statically from this source.

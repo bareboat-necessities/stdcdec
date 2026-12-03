@@ -1,6 +1,12 @@
 # stdcdec
 Set of programs to receive Inmarsat-C signals
 
+Debian packages are built and tested in GitHub Actions for Bookworm and Trixie
+on `amd64`, `arm64` and `armhf`. The `stdcdec` package installs `stdc_demod`,
+`stdc_decoder` and `stdc_parser`. The `stdcdec-src` package provides the Debian
+source under `/usr/src/stdcdec/`, including the pinned `inmarsatc` library.
+Download the packages from the [Debian releases](https://github.com/bareboat-necessities/stdcdec/releases).
+
 Related projects:
 
     inmarsatc: library with all functions to receive Inmarsat-C signals

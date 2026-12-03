@@ -1,0 +1,43 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: stdcdec
+Source: https://github.com/cropinghigh/stdcdec
+
+Files: *
+Copyright: 2021-2022 cropinghigh and contributors
+License: GPL-3
+
+Files: third_party/inmarsatc/*
+Copyright: 2021-2022 cropinghigh and contributors
+           2017 microp11 (Scytale-C)
+           1995 Phil Karn, KA9Q (Viterbi decoder portions)
+License: GPL-3
+Comment: See third_party/inmarsatc/README.md and the upstream source notices.
+
+Files: json.hpp
+Copyright: 2013-2019 Niels Lohmann <https://nlohmann.me/>
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ THE SOFTWARE.
+
+Files: debian/* ci/* .github/workflows/* embarcos-pkg.json
+Copyright: 2026 Bareboat Necessities and contributors
+License: GPL-3
+
+License: GPL-3
+ The complete text of the GNU General Public License version 3 is available
+ in /usr/share/common-licenses/GPL-3 on Debian systems.
