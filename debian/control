@@ -1,0 +1,17 @@
+Source: stdcdec
+Section: hamradio
+Priority: optional
+Maintainer: Bareboat Necessities <bareboat-necessities@users.noreply.github.com>
+Build-Depends: debhelper-compat (= 13), cmake, pkg-config, libasound2-dev,
+ libaudiofile-dev
+Standards-Version: 4.6.2
+Rules-Requires-Root: no
+Homepage: https://github.com/bareboat-necessities/stdcdec
+
+Package: stdcdec
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: Command-line tools for receiving Inmarsat-C signals
+ Demodulate Inmarsat-C audio from a file, UDP stream or ALSA device,
+ decode the resulting symbols into frames, and parse the frames into
+ packets and messages. The three tools can connect to each other over UDP.

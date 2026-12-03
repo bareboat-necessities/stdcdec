@@ -1,0 +1,5 @@
+stdcdec (0.1.0) unstable; urgency=medium
+
+  * Package the Inmarsat-C demodulator, decoder and parser for Debian.
+
+ -- Bareboat Necessities <bareboat-necessities@users.noreply.github.com>  Thu, 03 Dec 2026 18:07:38 +0000
